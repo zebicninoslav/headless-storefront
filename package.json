@@ -1,0 +1,21 @@
+{
+	"name": "headless-storefront",
+	"version": "1.0.0",
+	"description": "Headless WooCommerce storefront: React 19 + TypeScript on the WooCommerce Store API.",
+	"author": "Ninoslav Zebic",
+	"license": "GPL-2.0-or-later",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build": "node scripts/build.mjs",
+		"dev": "node scripts/build.mjs --dev"
+	},
+	"dependencies": {
+		"react": "^19.2.0",
+		"react-dom": "^19.2.0"
+	},
+	"devDependencies": {
+		"esbuild": "^0.24.0",
+		"typescript": "^5.6.0"
+	}
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Drina Supply · Headless WooCommerce storefront</title>
+	<meta name="description" content="A headless WooCommerce storefront built with React 19 and TypeScript on the WooCommerce Store API.">
+	<meta name="theme-color" content="#f5f2eb">
+	<link rel="icon" href="favicon.svg" type="image/svg+xml">
+	<link rel="preload" href="fonts/inter-regular.woff" as="font" type="font/woff" crossorigin>
+	<link rel="preload" href="fonts/lora-variable.woff" as="font" type="font/woff" crossorigin>
+	<link rel="stylesheet" href="app.css">
+	<script>
+		// Connect to a WooCommerce store: set its URL here (the store needs the Headless Bridge plugin).
+		// Leave empty for demo mode with sample data.
+		window.STORE_URL = '';
+	</script>
+</head>
+<body>
+	<div id="root"></div>
+	<noscript>This storefront needs JavaScript.</noscript>
+	<script type="module" src="app.js"></script>
+</body>
+</html>
